@@ -1,3 +1,4 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import '../globals.css';
 import BreadcrumbsNavigation from '../BreadcrumbsNavigation';
 import Contact from './components/Contact';
@@ -11,6 +12,7 @@ import { ArrowForward } from '@mui/icons-material';
 import { contact } from '../../lib/const/Link';
 
 export const metadata = {
+  openGraph: createOpenGraph('/demand/'),
   title: '開発支援事業 | 開発実績多数！株式会社レクト',
 };
 

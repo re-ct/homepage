@@ -1,3 +1,4 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import '../../globals.css';
 import Box from '@mui/material/Box';
 import CourseDetail from './CourseDetail';
@@ -27,6 +28,10 @@ export async function generateMetadata({ params }: CoursePageProps) {
   }
 
   return {
+    openGraph: createOpenGraph(
+      `/school/${encodeURIComponent(courseSlug)}/`,
+      'repros',
+    ),
     title: `${course.name.category} ${course.name.level}コース | プログラミングを学ぶならRe:ProS(レプロス)`,
   };
 }

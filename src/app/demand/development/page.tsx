@@ -1,3 +1,4 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import '../../globals.css';
 import BreadcrumbsNavigation from '../../BreadcrumbsNavigation';
 import KeyVisual from './KeyVisual';
@@ -12,6 +13,7 @@ import { demandDevelopmentTitle } from '@/lib/const/BreadCrumbTitle';
 import { contact } from '../../../lib/const/Link';
 
 export const metadata = {
+  openGraph: createOpenGraph('/demand/development/'),
   title:
     'ソフトウェア開発の相談・依頼 | 開発実績多数！ソフトウェア開発の依頼は株式会社レクトへ',
 };

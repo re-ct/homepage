@@ -1,3 +1,4 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import '../globals.css';
 import BreadcrumbsNavigation from '../BreadcrumbsNavigation';
 import Box from '@mui/material/Box';
@@ -14,6 +15,7 @@ import Instagram from './Instagram';
 import { schoolTopTitle } from '@/lib/const/BreadCrumbTitle';
 
 export const metadata = {
+  openGraph: createOpenGraph('/school/', 'repros'),
   title: '豊川市でプログラミングを学ぶならRe:ProS(レプロス repros)',
   description:
     '小学2年生~高校3年生までを対象とした豊川市のプログラミングスクール。現役エンジニアが低価格で教えます。',

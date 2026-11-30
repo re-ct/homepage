@@ -1,7 +1,12 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import '../globals.css';
 import Container from '@mui/material/Container';
 import { Typography, Box } from '@mui/material';
 import Policy from './Policy';
+
+export const metadata = {
+  openGraph: createOpenGraph('/privacy/'),
+};
 
 const Privacy = () => {
   return (

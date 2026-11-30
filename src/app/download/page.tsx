@@ -1,3 +1,4 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import '../globals.css';
 import BreadcrumbsNavigation from '../BreadcrumbsNavigation';
 import Box from '@mui/material/Box';
@@ -9,6 +10,7 @@ import { ArrowForward } from '@mui/icons-material';
 import { ArrowDownward } from '@mui/icons-material';
 
 export const metadata = {
+  openGraph: createOpenGraph('/download/'),
   title: 'お役立ち資料一覧 | 株式会社レクト',
   description: '株式会社レクトのサービスや活動に関する資料をご覧いただけます。',
   robots: 'index,follow',

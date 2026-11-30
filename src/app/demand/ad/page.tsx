@@ -1,3 +1,4 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import '../../globals.css';
 import BreadcrumbsNavigation from '../../BreadcrumbsNavigation';
 import KeyVisual from './KeyVisual';
@@ -10,6 +11,7 @@ import { adTopTitle } from '@/lib/const/BreadCrumbTitle';
 import { adContact } from '../../../lib/const/Link';
 
 export const metadata = {
+  openGraph: createOpenGraph('/demand/ad/'),
   title: 'インタラクティブ広告の制作承ります | 株式会社レクト',
 };
 
