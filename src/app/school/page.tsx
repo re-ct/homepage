@@ -14,6 +14,9 @@ import Instagram from './Instagram';
 import { schoolTopTitle } from '@/lib/const/BreadCrumbTitle';
 
 export const metadata = {
+  openGraph: {
+    images: ['https://re-ct.co.jp/image/ogp_repros.png'],
+  },
   title: '豊川市でプログラミングを学ぶならRe:ProS(レプロス repros)',
   description:
     '小学2年生~高校3年生までを対象とした豊川市のプログラミングスクール。現役エンジニアが低価格で教えます。',

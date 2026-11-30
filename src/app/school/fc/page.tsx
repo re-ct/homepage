@@ -11,6 +11,9 @@ import Faq from './Faq';
 import Contact from './Contact';
 
 export const metadata = {
+  openGraph: {
+    images: ['https://re-ct.co.jp/image/ogp_repros.png'],
+  },
   title:
     'こども向けプログラミング教室のフランチャイズパートナー募集 | プログラミング教室 Re:ProS(レプロス repros)',
   description:
