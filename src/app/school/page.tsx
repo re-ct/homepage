@@ -16,6 +16,7 @@ import { schoolTopTitle } from '@/lib/const/BreadCrumbTitle';
 export const metadata = {
   openGraph: {
     images: ['https://re-ct.co.jp/image/ogp_repros.png'],
+    type: 'website',
   },
   title: '豊川市でプログラミングを学ぶならRe:ProS(レプロス repros)',
   description:

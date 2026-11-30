@@ -8,6 +8,7 @@ import KeyVisual from './KeyVisual';
 export const metadata = {
   openGraph: {
     images: ['https://re-ct.co.jp/image/ogp_repros.png'],
+    type: 'website',
   },
   title: 'エンジニアのお悩みを無料でサポート Re:ProS Career',
   description:
