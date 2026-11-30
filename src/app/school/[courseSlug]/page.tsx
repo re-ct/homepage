@@ -27,6 +27,10 @@ export async function generateMetadata({ params }: CoursePageProps) {
   }
 
   return {
+    openGraph: {
+      images: ['https://re-ct.co.jp/image/ogp_repros.png'],
+      type: 'website',
+    },
     title: `${course.name.category} ${course.name.level}コース | プログラミングを学ぶならRe:ProS(レプロス)`,
   };
 }
