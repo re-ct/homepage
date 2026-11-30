@@ -11,7 +11,6 @@ export const metadata = {
   openGraph: {
     images: ['https://re-ct.co.jp/image/ogp_corporate.png'],
     type: 'website',
-    url: './',
   },
   icons: {
     icon: [{ url: '/icon.ico', type: 'image/x-icon' }],

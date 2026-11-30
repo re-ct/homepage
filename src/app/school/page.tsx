@@ -17,7 +17,6 @@ export const metadata = {
   openGraph: {
     images: ['https://re-ct.co.jp/image/ogp_repros.png'],
     type: 'website',
-    url: './',
   },
   title: '豊川市でプログラミングを学ぶならRe:ProS(レプロス repros)',
   description:
