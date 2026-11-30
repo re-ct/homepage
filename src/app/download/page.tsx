@@ -9,6 +9,11 @@ import { ArrowForward } from '@mui/icons-material';
 import { ArrowDownward } from '@mui/icons-material';
 
 export const metadata = {
+  openGraph: {
+    images: ['https://re-ct.co.jp/image/ogp_corporate.png'],
+    type: 'website',
+    url: 'https://re-ct.co.jp/download/',
+  },
   title: 'お役立ち資料一覧 | 株式会社レクト',
   description: '株式会社レクトのサービスや活動に関する資料をご覧いただけます。',
   robots: 'index,follow',

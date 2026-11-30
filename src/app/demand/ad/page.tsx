@@ -10,6 +10,11 @@ import { adTopTitle } from '@/lib/const/BreadCrumbTitle';
 import { adContact } from '../../../lib/const/Link';
 
 export const metadata = {
+  openGraph: {
+    images: ['https://re-ct.co.jp/image/ogp_corporate.png'],
+    type: 'website',
+    url: 'https://re-ct.co.jp/demand/ad/',
+  },
   title: 'インタラクティブ広告の制作承ります | 株式会社レクト',
 };
 

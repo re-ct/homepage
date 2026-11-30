@@ -12,6 +12,11 @@ import { demandDevelopmentTitle } from '@/lib/const/BreadCrumbTitle';
 import { contact } from '../../../lib/const/Link';
 
 export const metadata = {
+  openGraph: {
+    images: ['https://re-ct.co.jp/image/ogp_corporate.png'],
+    type: 'website',
+    url: 'https://re-ct.co.jp/demand/development/',
+  },
   title:
     'ソフトウェア開発の相談・依頼 | 開発実績多数！ソフトウェア開発の依頼は株式会社レクトへ',
 };

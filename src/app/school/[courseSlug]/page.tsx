@@ -30,6 +30,7 @@ export async function generateMetadata({ params }: CoursePageProps) {
     openGraph: {
       images: ['https://re-ct.co.jp/image/ogp_repros.png'],
       type: 'website',
+      url: `https://re-ct.co.jp/school/${encodeURIComponent(courseSlug)}/`,
     },
     title: `${course.name.category} ${course.name.level}コース | プログラミングを学ぶならRe:ProS(レプロス)`,
   };

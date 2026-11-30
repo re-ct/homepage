@@ -9,6 +9,7 @@ export const metadata = {
   openGraph: {
     images: ['https://re-ct.co.jp/image/ogp_repros.png'],
     type: 'website',
+    url: 'https://re-ct.co.jp/career/regulations/',
   },
   title: '求職者・求人者の皆様へのご案内 | Re:ProS Career',
   description:
