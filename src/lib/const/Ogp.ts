@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 
 const images = {
-  corporate: '/image/ogp_corporate.png',
-  repros: '/image/ogp_repros.png',
+  corporate: 'ogp_corporate.png',
+  repros: 'ogp_repros.png',
 };
 
 export function createOpenGraph(
@@ -10,7 +10,7 @@ export function createOpenGraph(
   brand: keyof typeof images = 'corporate',
 ): Metadata['openGraph'] {
   return {
-    images: [images[brand]],
+    images: [`/image/${images[brand]}`],
     type: 'website',
     url: path,
   };
