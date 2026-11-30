@@ -1,3 +1,4 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import '../../globals.css';
 import Box from '@mui/material/Box';
 import { Download } from '../../../lib/const/Download';
@@ -25,11 +26,7 @@ export async function generateMetadata({ params }: DownloadDetailsPageProps) {
   }
 
   return {
-    openGraph: {
-      images: ['https://re-ct.co.jp/image/ogp_corporate.png'],
-      type: 'website',
-      url: `https://re-ct.co.jp/download/${encodeURIComponent(downloadSlug)}/`,
-    },
+    openGraph: createOpenGraph(`/download/${encodeURIComponent(downloadSlug)}/`),
     title: `${item.name} | 株式会社レクト`,
   };
 }

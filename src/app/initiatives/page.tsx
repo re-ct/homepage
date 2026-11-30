@@ -1,3 +1,4 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import '../globals.css';
 import BreadcrumbsNavigation from '../BreadcrumbsNavigation';
 import Contact from '../demand/components/Contact';
@@ -8,11 +9,7 @@ import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
 
 export const metadata = {
-  openGraph: {
-    images: ['https://re-ct.co.jp/image/ogp_corporate.png'],
-    type: 'website',
-    url: 'https://re-ct.co.jp/initiatives/',
-  },
+  openGraph: createOpenGraph('/initiatives/'),
   title: '社内の取り組み | 株式会社レクト',
   description: '株式会社レクトのさまざまな取り組みについてご紹介します。',
 };

@@ -1,3 +1,4 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import Header from '../components/Header/Header';
 import ThemeRegistry from '@/components/ThemeRegistry/ThemeRegistry';
 import Footer from '../components/Footer/Footer';
@@ -8,10 +9,7 @@ export const metadata = {
   title: '株式会社レクト',
   description: '社会のコミュニケーションをITの力でもっと活発に',
   robots: 'index,follow',
-  openGraph: {
-    images: ['https://re-ct.co.jp/image/ogp_corporate.png'],
-    type: 'website',
-  },
+  openGraph: createOpenGraph(),
   icons: {
     icon: [{ url: '/icon.ico', type: 'image/x-icon' }],
     shortcut: [{ url: '/icon.ico', type: 'image/x-icon' }],

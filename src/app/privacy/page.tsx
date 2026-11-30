@@ -1,14 +1,11 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import '../globals.css';
 import Container from '@mui/material/Container';
 import { Typography, Box } from '@mui/material';
 import Policy from './Policy';
 
 export const metadata = {
-  openGraph: {
-    images: ['https://re-ct.co.jp/image/ogp_corporate.png'],
-    type: 'website',
-    url: 'https://re-ct.co.jp/privacy/',
-  },
+  openGraph: createOpenGraph('/privacy/'),
 };
 
 const Privacy = () => {

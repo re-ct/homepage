@@ -1,3 +1,4 @@
+import { createOpenGraph } from '@/lib/const/Ogp';
 import '../globals.css';
 import Box from '@mui/material/Box';
 import Post from './Post';
@@ -6,11 +7,7 @@ import BreadcrumbsNavigation from '../BreadcrumbsNavigation';
 import { announcementTitle } from '@/lib/const/BreadCrumbTitle';
 
 export const metadata = {
-  openGraph: {
-    images: ['https://re-ct.co.jp/image/ogp_corporate.png'],
-    type: 'website',
-    url: 'https://re-ct.co.jp/announcement/',
-  },
+  openGraph: createOpenGraph('/announcement/'),
   title: '電子公告 | 株式会社レクト',
   description: '株式会社レクトの電子公告をご覧いただけます。',
 };
