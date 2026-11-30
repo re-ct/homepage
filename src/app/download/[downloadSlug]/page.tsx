@@ -26,7 +26,9 @@ export async function generateMetadata({ params }: DownloadDetailsPageProps) {
   }
 
   return {
-    openGraph: createOpenGraph(`/download/${encodeURIComponent(downloadSlug)}/`),
+    openGraph: createOpenGraph(
+      `/download/${encodeURIComponent(downloadSlug)}/`,
+    ),
     title: `${item.name} | 株式会社レクト`,
   };
 }
