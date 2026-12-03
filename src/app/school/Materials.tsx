@@ -1,7 +1,7 @@
 'use client';
 import headingMaterialsImg from '../../../public/image/school/heading_materials.png';
-import book from '../../../public/image/school/thumbnail_book_1.webp';
-import useMediaQuery from '@mui/material/useMediaQuery';
+import bookBronze from '../../../public/image/school/thumbnail_book_1.webp';
+import bookSilver from '../../../public/image/school/thumbnail_book_2.webp';
 import { CommonLink } from '../../components/CommonLink';
 import { Box, Typography, Container, Button } from '@mui/material';
 import {
@@ -66,11 +66,28 @@ const sxStyles = {
     fontSize: '14px',
     fontWeight: 'bold',
     color: '#333',
-    marginTop: '32px',
     display: 'inline-flex',
+    flexShrink: 0,
+    padding: '4px 16px',
+    border: 'solid 1px #333',
+    borderRadius: 60,
+    background: '#fff',
+    textTransform: 'none',
     '&:hover': {
-      opacity: 0.8,
-      backgroundColor: 'transparent',
+      bgcolor: 'rgba(0,0,0,0.1)',
+    },
+  },
+  seeAllPc: {
+    '@media screen and (max-width:768px)': {
+      display: 'none',
+    },
+  },
+  seeAllSp: {
+    display: 'none',
+    '@media screen and (max-width:768px)': {
+      display: 'block',
+      mt: 4,
+      paddingInline: '24px',
     },
   },
   listBox: {
@@ -124,62 +141,83 @@ const sxStyles = {
       paddingInline: '24px',
     },
   },
-  bookWrap: {
+  bookGroup: {
     mt: 2,
-    cursor: 'pointer',
+    textAlign: 'left',
     '@media screen and (max-width: 768px)': {
       paddingInline: '24px',
     },
+  },
+  bookGroupHeading: {
+    fontSize: '18px',
+    fontWeight: 'bold',
+  },
+  bookGroupIntro: {
+    fontSize: '14px',
+    mt: 1,
+  },
+  bookInfo: {
+    mt: 3,
+    backgroundColor: '#fff',
+    borderRadius: '8px',
+    boxShadow: '0px 0px 5px rgba(34, 106, 170, 0.1)',
+    padding: '24px 24px 32px 24px',
+    '@media screen and (max-width: 768px)': {
+      padding: '28px 16px 32px 16px',
+    },
+  },
+  bookTitle: {
+    fontSize: '17px',
+    fontWeight: 'bold',
+  },
+  bookDetails: {
+    fontSize: '12px',
+    mt: '12px',
+  },
+  bookWrap: {
+    mt: 3,
+    display: 'grid',
+    gridTemplateColumns: 'repeat(4, 1fr)',
+    gap: '24px',
+    '@media screen and (max-width: 768px)': {
+      gridTemplateColumns: 'repeat(2, minmax(0, 180px))',
+      gap: '16px',
+    },
     '& > a': {
-      display: 'grid',
-      gridTemplateColumns: '130px 1fr',
-      backgroundColor: '#fff',
-      width: '100%',
-      borderRadius: '8px',
-      boxShadow: '0px 0px 5px rgba(34, 106, 170, 0.1)',
-      padding: 3,
-      columnGap: '24px',
+      display: 'flex',
+      flexDirection: 'column',
+      rowGap: '12px',
       cursor: 'pointer',
-      '@media screen and (max-width: 768px)': {
-        gridTemplateColumns: '1fr',
-        gridTemplateRows: '180px auto auto auto',
-        rowGap: '16px',
-        paddingInline: 2,
-      },
       '&:hover': {
         opacity: 0.8,
-        backgroundColor: '#fff',
       },
     },
     img: {
       width: '100%',
       height: 'auto',
       boxShadow: '0px 0px 4px rgba(34, 106, 170, 0.2)',
-      '@media screen and (max-width: 768px)': {
-        height: '100%',
-        width: 'auto',
-        marginInline: 'auto',
-      },
     },
   },
-  bookText: {
-    textAlign: 'left',
-    cursor: 'pointer',
-  },
-  bookTitle: {
-    fontSize: '16px',
+  bookGrade: {
+    fontSize: '14px',
     fontWeight: 'bold',
+    color: '#333',
+    lineHeight: 1,
+    whiteSpace: 'nowrap',
+    display: 'inline-flex',
+    alignItems: 'center',
+    gap: 1,
     cursor: 'pointer',
-  },
-  bookDetails: {
-    fontSize: '12px',
-    mt: 1,
-    cursor: 'pointer',
+    '& > svg': {
+      display: 'block',
+      flexShrink: 0,
+    },
   },
   menu: {
     display: 'flex',
     justifyContent: 'space-between',
     alignItems: 'center',
+    columnGap: 2,
   },
   menuIcon: {
     display: 'flex',
@@ -253,8 +291,47 @@ const movieList: Movie[] = [
 
 const MOVIE_SLIDE_THRESHOLD = 3;
 
+type Book = {
+  id: string;
+  grade: string;
+  label: string;
+  href: string;
+  img: string;
+  gaLabel: string;
+};
+
+const bookList: Book[] = [
+  {
+    id: 'bronze',
+    grade: 'Bronze(3級)',
+    label: 'ブロンズ級',
+    href: 'https://amzn.asia/d/09sHtK7E',
+    img: bookBronze.src,
+    gaLabel: 'school_exambook_link',
+  },
+  {
+    id: 'silver',
+    grade: 'Silver(2級)',
+    label: 'シルバー級',
+    href: 'https://amzn.asia/d/00ECqemL',
+    img: bookSilver.src,
+    gaLabel: 'school_exambook_silver_link',
+  },
+];
+
 const Movies = () => {
-  const isSmallScreen = useMediaQuery('(max-width:450px)');
+  const seeAllButton = (
+    <Button
+      variant="text"
+      href="https://www.udemy.com/user/ling-mu-you-ji-28/"
+      target="_blank"
+      rel="noopener noreferrer"
+      endIcon={<PlayCircle />}
+      sx={sxStyles.textLink}
+    >
+      すべて見る
+    </Button>
+  );
   return (
     <Box sx={{ pt: 7, pb: 10, bgcolor: '#F5F5F5' }}>
       <Box sx={sxStyles.wrap}>
@@ -277,6 +354,7 @@ const Movies = () => {
               </Typography>
             </Box>
             <Box sx={sxStyles.menuIcon}>
+              <Box sx={sxStyles.seeAllPc}>{seeAllButton}</Box>
               {movieList.length > MOVIE_SLIDE_THRESHOLD && (
                 <>
                   <Box className="custom-prev-button">
@@ -346,55 +424,54 @@ const Movies = () => {
               ))}
             </Swiper>
           </Container>
-          <Button
-            variant="text"
-            href="https://www.udemy.com/user/ling-mu-you-ji-28/"
-            target="_blank"
-            rel="noopener noreferrer"
-            endIcon={<PlayCircle />}
-            sx={sxStyles.textLink}
-          >
-            すべて見る
-          </Button>
+          <Box sx={sxStyles.seeAllSp}>{seeAllButton}</Box>
         </Box>
         <Box component="section" sx={sxStyles.section}>
           <Typography variant="h3" sx={sxStyles.subHeading}>
             書籍
           </Typography>
-          <Typography variant="body2" sx={sxStyles.introduction}>
-            ジュニア・プログラミング検定の合格を目指す方のために、対策模擬問題集を制作・販売しています！
-          </Typography>
-          <Box sx={sxStyles.bookWrap}>
-            <CommonLink
-              link={{
-                href: 'https://amzn.asia/d/09sHtK7E',
-                external: true,
-              }}
-              gaLabel="school_exambook_link"
-            >
-              <img
-                src={book.src}
-                alt="オリジナル教材"
-                width="600"
-                height="848"
-              />
-              <Box sx={sxStyles.bookText}>
-                <Typography sx={sxStyles.bookTitle}>
-                  ジュニアプログラミング検定 Scratch部門 Ver3.0
-                  {!isSmallScreen && <br />}Bronze(3級) 模擬問題集
-                </Typography>
-                <Typography sx={sxStyles.bookDetails}>
-                  Re:ProSオリジナル！ジュニア・プログラミング検定の出題傾向を分析したオリジナル問題集です。
-                </Typography>
-                <Typography sx={sxStyles.bookDetails}>
-                  ・本番を想定した5つの模擬問題を収録
-                  <br />
-                  ・すべて解説つき・模範回答あり
-                  <br />
-                  ・記述対策（説明文の書き方）にも対応
-                </Typography>
+          <Box sx={sxStyles.bookGroup}>
+            <Typography sx={sxStyles.bookGroupIntro}>
+              ジュニア・プログラミング検定の合格を目指す方のために、対策模擬問題集を制作・販売しています！
+            </Typography>
+            <Box sx={sxStyles.bookInfo}>
+              <Typography variant="h5" sx={sxStyles.bookTitle}>
+                ジュニアプログラミング検定 Scratch部門 Ver3.0 模擬問題集
+              </Typography>
+              <Typography sx={sxStyles.bookDetails}>
+                Re:ProSオリジナル！ジュニア・プログラミング検定の出題傾向を分析したオリジナル問題集です。
+              </Typography>
+              <Typography sx={sxStyles.bookDetails}>
+                ・本番を想定した5つの模擬問題を収録
+                <br />
+                ・すべて解説つき・模範回答あり
+                <br />
+                ・記述対策（説明文の書き方）にも対応
+              </Typography>
+              <Box sx={sxStyles.bookWrap}>
+                {bookList.map((item) => (
+                  <CommonLink
+                    key={item.id}
+                    link={{
+                      href: item.href,
+                      external: true,
+                    }}
+                    gaLabel={item.gaLabel}
+                  >
+                    <img
+                      src={item.img}
+                      alt={`ジュニアプログラミング検定 Scratch部門 Ver3.0 ${item.grade} 模擬問題集`}
+                      width="600"
+                      height="850"
+                    />
+                    <Typography component="span" sx={sxStyles.bookGrade}>
+                      {item.label}
+                      <PlayCircle sx={{ fontSize: '16px' }} />
+                    </Typography>
+                  </CommonLink>
+                ))}
               </Box>
-            </CommonLink>
+            </Box>
           </Box>
         </Box>
       </Box>
