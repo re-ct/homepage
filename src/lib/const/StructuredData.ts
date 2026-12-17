@@ -72,6 +72,10 @@ export const fcData = {
     '@type': 'Audience',
     audienceType: 'プログラミング教室の開業・副業を検討している方',
   },
+  areaServed: {
+    '@type': 'Country',
+    name: '日本',
+  },
   offers: [
     {
       '@type': 'Offer',
