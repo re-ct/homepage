@@ -25,6 +25,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1,
     },
     {
+      url: `${url}/school/roblox-intermediate/`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 1,
+    },
+    {
       url: `${url}/school/software-intermediate/`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
