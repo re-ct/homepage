@@ -76,7 +76,7 @@ const KeyVisual = () => {
         }}
       >
         <Typography
-          component="h2"
+          component="h1"
           sx={{
             fontSize: '50px',
             letterSpacing: '0.04em',

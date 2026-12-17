@@ -62,7 +62,7 @@ const KeyVisual = () => {
         <Typography sx={sxStyles.subCopy}>
           エンジニアのお悩みを無料でサポート
         </Typography>
-        <Typography sx={sxStyles.mainCopy}>
+        <Typography component="h1" sx={sxStyles.mainCopy}>
           キャリアのモヤモヤ
           <br />
           現役エンジニアと{isSmallScreen && <br />}話してみませんか

@@ -107,6 +107,10 @@ const sxStyles = {
       },
     },
   },
+  heading: {
+    fontSize: 'inherit',
+    fontWeight: 'inherit',
+  },
   pcTitle: {
     backgroundColor: commonSxStyles.color.primary[900],
     color: commonSxStyles.color.white,
@@ -162,16 +166,18 @@ const KeyVisual = () => {
               <br />
               収益に変えよう
             </Typography>
-            <Typography sx={sxStyles.pcTitle}>
-              プログラミング教室 Re:ProS | フランチャイズオーナー募集
-            </Typography>
-            <Typography sx={sxStyles.spTitle}>
-              プログラミング教室 Re:ProS
-            </Typography>
-            <br />
-            <Typography sx={sxStyles.spTitle}>
-              フランチャイズオーナー募集
-            </Typography>
+            <Box component="h1" sx={sxStyles.heading}>
+              <Typography component="span" sx={sxStyles.pcTitle}>
+                プログラミング教室 Re:ProS | フランチャイズオーナー募集
+              </Typography>
+              <Typography component="span" sx={sxStyles.spTitle}>
+                プログラミング教室 Re:ProS
+              </Typography>
+              <br />
+              <Typography component="span" sx={sxStyles.spTitle}>
+                フランチャイズオーナー募集
+              </Typography>
+            </Box>
           </Box>
         </FadeInOnView>
         <Box sx={sxStyles.imageBox}>
