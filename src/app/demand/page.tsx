@@ -14,6 +14,12 @@ import { contact } from '../../lib/const/Link';
 export const metadata = {
   openGraph: createOpenGraph('/demand/'),
   title: '開発支援事業 | 開発実績多数！株式会社レクト',
+  description:
+    'Webアプリ開発、生成AIの導入・業務効率化、インタラクティブ広告の制作を行う、株式会社レクトの開発支援事業。バックエンドからフロントエンドまで一貫して対応します。',
+  robots: 'index,follow',
+  alternates: {
+    canonical: 'https://re-ct.co.jp/demand/',
+  },
 };
 
 type Service = {
