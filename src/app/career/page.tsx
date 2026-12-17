@@ -13,7 +13,7 @@ export const metadata = {
     'キャリアのモヤモヤ、現役エンジニアと話してみませんか？現場を知るプロが、スキル評価や成長ロードマップを個別に提案。転職意欲の有無は問いません。まずは今の悩みをお聞かせください。',
   robots: 'index,follow',
   alternates: {
-    canonical: 'https://re-ct.co.jp/career',
+    canonical: 'https://re-ct.co.jp/career/',
   },
 };
 

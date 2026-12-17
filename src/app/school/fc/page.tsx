@@ -19,7 +19,7 @@ export const metadata = {
     'Re:Pros(レプロス repros)のFCはプログラミングの知識や経験がない未経験の方でも専門的な教材の導入が行えます。小学生・中学生・高校生向けこどもプログラミング教室のフランチャイズパートナーを募集しています。授業の流れや解説がすべて教材にまとまっているため、たくさんのプログラミング知識は必要ありません。まずはお気軽にご相談ください。',
   robots: 'index,follow',
   alternates: {
-    canonical: 'https://re-ct.co.jp/school/fc',
+    canonical: 'https://re-ct.co.jp/school/fc/',
   },
 };
 

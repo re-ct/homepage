@@ -14,7 +14,7 @@ export const metadata = {
     'ITエンジニア採用に特化した専門エージェントサービスです。現役エンジニアのキャリアアドバイザーが、貴社の現場に合う人材を厳選紹介。入社決定時のみ費用が発生する完全成功報酬型です。',
   robots: 'index,follow',
   alternates: {
-    canonical: 'https://re-ct.co.jp/career/for-business',
+    canonical: 'https://re-ct.co.jp/career/for-business/',
   },
 };
 
