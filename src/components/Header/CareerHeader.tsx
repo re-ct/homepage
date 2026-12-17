@@ -218,7 +218,7 @@ const CareerHeader = () => {
       <Box sx={sxStyles.header}>
         <CommonLink
           link={{
-            href: '/career',
+            href: '/career/',
             external: false,
           }}
         >
@@ -235,7 +235,7 @@ const CareerHeader = () => {
           <Box sx={sxStyles.link}>
             <CommonLink
               link={{
-                href: '/career/for-business',
+                href: '/career/for-business/',
                 external: true,
               }}
             >
@@ -307,7 +307,7 @@ const CareerHeader = () => {
             >
               <CommonLink
                 link={{
-                  href: '/career/for-business',
+                  href: '/career/for-business/',
                   external: true,
                 }}
               >

@@ -6,6 +6,13 @@ import Policy from './Policy';
 
 export const metadata = {
   openGraph: createOpenGraph('/privacy/'),
+  title: 'プライバシーポリシー | 株式会社レクト',
+  description:
+    '株式会社レクトが提供するサービスにおける、個人情報の取扱いについて定めたプライバシーポリシーです。',
+  robots: 'index,follow',
+  alternates: {
+    canonical: 'https://re-ct.co.jp/privacy/',
+  },
 };
 
 const Privacy = () => {

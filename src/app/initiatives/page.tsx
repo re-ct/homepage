@@ -12,6 +12,10 @@ export const metadata = {
   openGraph: createOpenGraph('/initiatives/'),
   title: '社内の取り組み | 株式会社レクト',
   description: '株式会社レクトのさまざまな取り組みについてご紹介します。',
+  robots: 'index,follow',
+  alternates: {
+    canonical: 'https://re-ct.co.jp/initiatives/',
+  },
 };
 
 const sxStyles = {

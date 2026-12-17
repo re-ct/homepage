@@ -54,13 +54,13 @@ const SchoolHeader = () => {
   const router = useRouter();
   const schoolHandleClick = (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault();
-    router.push('/school/complete');
+    router.push('/school/complete/');
   };
 
   return (
     <Toolbar sx={{ backgroundColor: '#fff' }}>
       <Box sx={sxStyles.schoolHeader}>
-        <Link href="/school">
+        <Link href="/school/">
           <Image
             alt="豊川市でプログラミングを学ぶならRe:ProS(レプロス)"
             src={logoReprosImg}

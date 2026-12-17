@@ -192,7 +192,7 @@ const Demand = () => {
             <Box component="li" key={item.id}>
               <CommonLink
                 link={{
-                  href: `/demand/${item.id}`,
+                  href: `/demand/${item.id}/`,
                   external: false,
                 }}
               >

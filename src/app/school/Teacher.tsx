@@ -101,7 +101,12 @@ const Teacher = () => {
       <Box sx={sxStyles.teacherListWrap}>
         <Box component="ul" sx={sxStyles.teacherList}>
           <Box component="li" sx={sxStyles.teacher}>
-            <img src={watanabe.src} width="500" height="416" />
+            <img
+              src={watanabe.src}
+              alt="講師 渡辺 優樹"
+              width="500"
+              height="416"
+            />
             <Typography variant="h3" sx={sxStyles.name}>
               渡辺 優樹
             </Typography>
@@ -119,7 +124,12 @@ const Teacher = () => {
             </List>
           </Box>
           <Box component="li" sx={sxStyles.teacher}>
-            <img src={suzuki.src} width="500" height="416" />
+            <img
+              src={suzuki.src}
+              alt="講師 鈴木 佑基"
+              width="500"
+              height="416"
+            />
             <Typography variant="h3" sx={sxStyles.name}>
               鈴木 佑基
             </Typography>

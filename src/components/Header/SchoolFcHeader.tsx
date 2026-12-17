@@ -279,7 +279,7 @@ const SchoolFcHeader = () => {
         <Box sx={sxStyles.schoolHeader}>
           <CommonLink
             link={{
-              href: '/school/fc',
+              href: '/school/fc/',
               external: false,
             }}
           >
