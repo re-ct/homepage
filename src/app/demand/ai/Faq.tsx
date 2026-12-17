@@ -2,6 +2,8 @@ import FadeInOnView from '@/components/FadeInOnView';
 import Heading2 from '../components/Heading2';
 import { Box, Typography } from '@mui/material';
 import { commonSxStyles } from '../components/Style';
+import JsonLd from '@/components/JsonLd';
+import { createFaqData } from '@/lib/const/StructuredData';
 
 type Question = {
   id: string;
@@ -93,6 +95,14 @@ const sxStyles = {
 const Faq = () => {
   return (
     <Box sx={sxStyles.section}>
+      <JsonLd
+        data={createFaqData(
+          questionData.map((item) => ({
+            question: item.question,
+            answer: item.answer.join('\n'),
+          })),
+        )}
+      />
       <FadeInOnView>
         <Box sx={sxStyles.inner}>
           <Heading2 subText="faq" mainText="よくあるご質問" />

@@ -5,6 +5,8 @@ import Flow from './Flow';
 import Advisors from './Advisors';
 import Features from './Features';
 import KeyVisual from './KeyVisual';
+import JsonLd from '@/components/JsonLd';
+import { createServiceData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/career/', 'repros'),
@@ -20,6 +22,16 @@ export const metadata = {
 const Career = () => {
   return (
     <main style={{ color: '#000' }}>
+      <JsonLd
+        data={createServiceData({
+          name: 'Re:ProS Career',
+          serviceType: 'エンジニア向けキャリア相談',
+          description: metadata.description,
+          path: '/career/',
+          audienceType: 'キャリアに悩みのあるエンジニア',
+          offers: { '@type': 'Offer', price: 0, priceCurrency: 'JPY' },
+        })}
+      />
       <KeyVisual />
       <Features />
       <Advisors />

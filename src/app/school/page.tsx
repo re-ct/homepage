@@ -13,6 +13,8 @@ import Contact from './Contact';
 import Materials from './Materials';
 import Instagram from './Instagram';
 import { schoolTopTitle } from '@/lib/const/BreadCrumbTitle';
+import JsonLd from '@/components/JsonLd';
+import { schoolData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/school/', 'repros'),
@@ -28,6 +30,7 @@ export const metadata = {
 const School = () => {
   return (
     <main>
+      <JsonLd data={schoolData} />
       <Box
         component="section"
         sx={{

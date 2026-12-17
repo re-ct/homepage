@@ -9,6 +9,8 @@ import { Courses } from '../../../lib/const/Courses';
 import { notFound } from 'next/navigation';
 import BreadcrumbsNavigation from '../../BreadcrumbsNavigation';
 import { schoolTopTitle } from '@/lib/const/BreadCrumbTitle';
+import JsonLd from '@/components/JsonLd';
+import { createCourseData } from '@/lib/const/StructuredData';
 
 export async function generateStaticParams() {
   return Courses.map((course) => ({
@@ -71,6 +73,7 @@ const CoursePage: React.FC<CoursePageProps> = async ({
 
   return (
     <main style={{ scrollMarginTop: '80px' }}>
+      <JsonLd data={createCourseData(course)} />
       <Box
         component="section"
         sx={{

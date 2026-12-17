@@ -9,6 +9,8 @@ import Contact from '../components/Contact';
 import Company from '../components/Company';
 import { adTopTitle } from '@/lib/const/BreadCrumbTitle';
 import { adContact } from '../../../lib/const/Link';
+import JsonLd from '@/components/JsonLd';
+import { createServiceData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/demand/ad/'),
@@ -24,6 +26,24 @@ export const metadata = {
 const Demand = () => {
   return (
     <main style={{ color: '#000' }}>
+      <JsonLd
+        data={createServiceData({
+          name: 'インタラクティブ広告の制作',
+          serviceType: 'インタラクティブ広告制作',
+          description: metadata.description,
+          path: '/demand/ad/',
+          offers: {
+            '@type': 'Offer',
+            priceSpecification: {
+              '@type': 'UnitPriceSpecification',
+              price: 5000,
+              priceCurrency: 'JPY',
+              unitCode: 'HUR',
+              valueAddedTaxIncluded: false,
+            },
+          },
+        })}
+      />
       <KeyVisual />
       <Example />
       <Case />

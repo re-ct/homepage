@@ -6,6 +6,8 @@ import Business from '../modules/Business';
 import Contact from '@/modules/Contact';
 import BreadcrumbsNavigation from './BreadcrumbsNavigation';
 import { schoolTopTitle } from '@/lib/const/BreadCrumbTitle';
+import JsonLd from '@/components/JsonLd';
+import { organizationData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/'),
@@ -20,6 +22,7 @@ export const metadata = {
 export default function Home() {
   return (
     <main>
+      <JsonLd data={organizationData} />
       <Kv />
       <Business />
       <Company />

@@ -11,6 +11,8 @@ import Contact from '../components/Contact';
 import Company from '../components/Company';
 import { demandDevelopmentTitle } from '@/lib/const/BreadCrumbTitle';
 import { contact } from '../../../lib/const/Link';
+import JsonLd from '@/components/JsonLd';
+import { createServiceData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/demand/development/'),
@@ -27,6 +29,14 @@ export const metadata = {
 const Demand = () => {
   return (
     <main style={{ color: '#000' }}>
+      <JsonLd
+        data={createServiceData({
+          name: 'ソフトウェア開発の相談・依頼',
+          serviceType: 'Web開発',
+          description: metadata.description,
+          path: '/demand/development/',
+        })}
+      />
       <KeyVisual />
       <Service />
       <Case />

@@ -10,6 +10,8 @@ import { CommonLink } from '../../components/CommonLink';
 import { commonSxStyles } from './components/Style';
 import { ArrowForward } from '@mui/icons-material';
 import { contact } from '../../lib/const/Link';
+import JsonLd from '@/components/JsonLd';
+import { createServiceData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/demand/'),
@@ -161,6 +163,14 @@ const sxStyles = {
 const Demand = () => {
   return (
     <main style={{ color: '#000' }}>
+      <JsonLd
+        data={createServiceData({
+          name: '開発支援事業',
+          serviceType: '開発支援',
+          description: metadata.description,
+          path: '/demand/',
+        })}
+      />
       <Box
         component="section"
         sx={{

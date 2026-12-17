@@ -1,6 +1,8 @@
 import Heading2 from '../components/Heading2';
 import { Box, Typography } from '@mui/material';
 import { commonSxStyles } from '../components/Style';
+import JsonLd from '@/components/JsonLd';
+import { createFaqData } from '@/lib/const/StructuredData';
 
 const questionData = [
   {
@@ -31,6 +33,7 @@ const Faq = () => {
         },
       }}
     >
+      <JsonLd data={createFaqData(questionData)} />
       <Box
         sx={{
           maxWidth: '940px',

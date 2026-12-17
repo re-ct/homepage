@@ -10,6 +10,8 @@ import Comparison from './Comparison';
 import Flow from './Flow';
 import Faq from './Faq';
 import Contact from './Contact';
+import JsonLd from '@/components/JsonLd';
+import { fcData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/school/fc/', 'repros'),
@@ -26,6 +28,7 @@ export const metadata = {
 const School = () => {
   return (
     <main>
+      <JsonLd data={fcData} />
       <KeyVisual />
       <Feature />
       <Fee />
