@@ -1,3 +1,4 @@
+'use client';
 import { Box, Typography } from '@mui/material';
 import Heading2 from '../components/Heading2';
 import { commonSxStyles } from '../components/Style';

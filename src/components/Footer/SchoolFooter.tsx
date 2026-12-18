@@ -97,7 +97,7 @@ const sxStyles = {
 
 const SchoolFooter = () => {
   const footerContent = [
-    { text: '豊川市でプログラミングを学ぶならRe:ProS', href: '/school' },
+    { text: '豊川市でプログラミングを学ぶならRe:ProS', href: '/school/' },
     {
       text: 'プログラミング総合情報メディア Re:ProS(レプロス)メディア',
       href: '/articles/',

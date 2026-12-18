@@ -153,7 +153,7 @@ const DownloadPage = () => {
                   <Box component="li" key={item.slug}>
                     <CommonLink
                       link={{
-                        href: `/download/${item.slug}`,
+                        href: `/download/${item.slug}/`,
                         external: false,
                       }}
                     >

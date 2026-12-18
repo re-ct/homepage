@@ -48,6 +48,8 @@ const sxStyles = {
     justifyContent: 'space-between',
     alignItems: 'center',
     mx: 'auto',
+    fontSize: '2em',
+    fontWeight: 'bold',
     '& > a': {
       textDecoration: 'none',
       display: 'flex',
@@ -237,7 +239,7 @@ const CareerBusinessHeader = () => {
         boxShadow: '0px 1px 2px rgba(0,0,0, 0.08)',
       }}
     >
-      <Box sx={sxStyles.header} component="h1">
+      <Box sx={sxStyles.header}>
         <CommonLink
           link={{
             href: '/career/for-business/',
@@ -260,7 +262,7 @@ const CareerBusinessHeader = () => {
           <Box sx={sxStyles.link}>
             <CommonLink
               link={{
-                href: '/career',
+                href: '/career/',
                 external: true,
               }}
             >

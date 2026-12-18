@@ -62,6 +62,7 @@ const sxStyles = {
     },
   },
   subHeading: {
+    display: 'block',
     color: '#fff',
     fontSize: '19px',
     marginTop: '8px',
@@ -72,6 +73,7 @@ const sxStyles = {
     },
   },
   heading: {
+    display: 'block',
     lineHeight: 1.8,
     marginTop: '8px',
     width: '453px',
@@ -129,7 +131,7 @@ const KeyVisual = () => {
         <Box
           sx={isSmallScreen ? sxStyles.keyVisualSmall : sxStyles.keyVisualLarge}
         >
-          <Box sx={sxStyles.headingWrap}>
+          <Box component="h1" sx={sxStyles.headingWrap}>
             <img
               src="../../../image/school/fv_balloon.png"
               alt="豊川で"
@@ -137,12 +139,13 @@ const KeyVisual = () => {
               height="101"
             />
             <Typography
+              component="span"
               variant="body2"
               sx={[{ fontWeight: '900' }, sxStyles.subHeading]}
             >
               とにかく楽しんで！気づいたら
             </Typography>
-            <Typography variant="body2" sx={sxStyles.heading}>
+            <Typography component="span" variant="body2" sx={sxStyles.heading}>
               <Typography
                 component="span"
                 variant="body2"

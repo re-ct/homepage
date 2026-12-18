@@ -11,6 +11,10 @@ export const metadata = {
   title: '求職者・求人者の皆様へのご案内 | Re:ProS Career',
   description:
     '株式会社レクトが運営する職業紹介事業Re:ProS Careerに係る情報を掲載しております。',
+  robots: 'index,follow',
+  alternates: {
+    canonical: 'https://re-ct.co.jp/career/regulations/',
+  },
 };
 
 const sxStyles = {

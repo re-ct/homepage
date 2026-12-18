@@ -43,6 +43,8 @@ const sxStyles = {
     justifyContent: 'space-between',
     alignItems: 'center',
     mx: 'auto',
+    fontSize: '2em',
+    fontWeight: 'bold',
     '& > a': {
       '@media screen and (max-width:768px)': {
         width: '46.4%',
@@ -213,10 +215,10 @@ const CareerHeader = () => {
         boxShadow: '0px 1px 2px rgba(0,0,0, 0.08)',
       }}
     >
-      <Box sx={sxStyles.header} component="h1">
+      <Box sx={sxStyles.header}>
         <CommonLink
           link={{
-            href: '/career',
+            href: '/career/',
             external: false,
           }}
         >
@@ -233,7 +235,7 @@ const CareerHeader = () => {
           <Box sx={sxStyles.link}>
             <CommonLink
               link={{
-                href: '/career/for-business',
+                href: '/career/for-business/',
                 external: true,
               }}
             >
@@ -305,7 +307,7 @@ const CareerHeader = () => {
             >
               <CommonLink
                 link={{
-                  href: '/career/for-business',
+                  href: '/career/for-business/',
                   external: true,
                 }}
               >

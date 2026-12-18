@@ -111,7 +111,7 @@ const CourseOtherList: React.FC<CourseOtherListProps> = ({
         <List sx={sxStyles.list}>
           {unreleasedCourses.map((unreleasedCourse) => (
             <ListItem key={unreleasedCourse.id} sx={sxStyles.listItem}>
-              <Link href={`/school/${unreleasedCourse.slug}`}>
+              <Link href={`/school/${unreleasedCourse.slug}/`}>
                 <Box sx={sxStyles.card}>
                   <Typography sx={sxStyles.title}>
                     {unreleasedCourse.name.category}

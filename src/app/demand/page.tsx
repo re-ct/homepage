@@ -10,10 +10,18 @@ import { CommonLink } from '../../components/CommonLink';
 import { commonSxStyles } from './components/Style';
 import { ArrowForward } from '@mui/icons-material';
 import { contact } from '../../lib/const/Link';
+import JsonLd from '@/components/JsonLd';
+import { createServiceData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/demand/'),
   title: '開発支援事業 | 開発実績多数！株式会社レクト',
+  description:
+    'Webアプリ開発、生成AIの導入・業務効率化、インタラクティブ広告の制作を行う、株式会社レクトの開発支援事業。バックエンドからフロントエンドまで一貫して対応します。',
+  robots: 'index,follow',
+  alternates: {
+    canonical: 'https://re-ct.co.jp/demand/',
+  },
 };
 
 type Service = {
@@ -155,6 +163,14 @@ const sxStyles = {
 const Demand = () => {
   return (
     <main style={{ color: '#000' }}>
+      <JsonLd
+        data={createServiceData({
+          name: '開発支援事業',
+          serviceType: '開発支援',
+          description: metadata.description,
+          path: '/demand/',
+        })}
+      />
       <Box
         component="section"
         sx={{
@@ -176,7 +192,7 @@ const Demand = () => {
             <Box component="li" key={item.id}>
               <CommonLink
                 link={{
-                  href: `/demand/${item.id}`,
+                  href: `/demand/${item.id}/`,
                   external: false,
                 }}
               >

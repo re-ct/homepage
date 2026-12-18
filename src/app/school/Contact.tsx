@@ -100,7 +100,7 @@ const Contact = () => {
   const router = useRouter();
   const handleClick = (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault();
-    router.push('/school/complete');
+    router.push('/school/complete/');
   };
   const isSmallScreen = useMediaQuery('(max-width:450px)');
   return (

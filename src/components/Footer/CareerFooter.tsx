@@ -97,8 +97,8 @@ const sxStyles = {
 
 const CareerFooter = () => {
   const footerContent = [
-    { text: '求職者の方', href: '/career' },
-    { text: '採用担当者の方', href: '/career/for-business' },
+    { text: '求職者の方', href: '/career/' },
+    { text: '採用担当者の方', href: '/career/for-business/' },
     {
       text: '求職者・求人者の皆様へのご案内',
       href: '/career/regulations/',

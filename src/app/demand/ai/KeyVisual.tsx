@@ -156,7 +156,7 @@ const KeyVisual = () => {
     <Box sx={sxStyles.section}>
       <Box sx={sxStyles.inner}>
         <Box sx={sxStyles.textArea}>
-          <Typography component="h2" sx={sxStyles.heading}>
+          <Typography component="h1" sx={sxStyles.heading}>
             あなたの会社の
             <br />
             AI活用をサポート
