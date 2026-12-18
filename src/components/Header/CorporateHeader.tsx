@@ -15,6 +15,10 @@ const sxStyles = {
     mx: 'auto',
     fontSize: '2em',
     fontWeight: 'bold',
+    '& > a': {
+      display: 'flex',
+      height: '40px',
+    },
   },
   button: {
     fontSize: 14,

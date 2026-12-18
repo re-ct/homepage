@@ -46,6 +46,7 @@ const sxStyles = {
     fontSize: '2em',
     fontWeight: 'bold',
     '& > a': {
+      display: 'flex',
       '@media screen and (max-width:768px)': {
         width: '46.4%',
         maxWidth: '259px',

@@ -11,7 +11,7 @@ import { organizationData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/'),
-  title: '株式会社レクト | 愛知県豊川市のシステム開発・プログラミング教室',
+  title: '株式会社レクト | 愛知県豊川市のプログラミング教室・システム開発',
   description:
     '愛知県豊川市の株式会社レクト。プログラミング教室Re:ProSの運営とフランチャイズ募集、Webシステムの開発支援や生成AIの導入支援、エンジニアのキャリア支援を行っています。',
   robots: 'index,follow',
