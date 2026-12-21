@@ -3,7 +3,6 @@ import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
 import fvLarge from '../../../public/image/school/fv_large.png';
 import fvSmall from '../../../public/image/school/fv_small.png';
-import useMediaQuery from '@mui/material/useMediaQuery';
 
 const sxStyles = {
   wrap: {
@@ -14,7 +13,7 @@ const sxStyles = {
       background: '#01329F',
     },
   },
-  keyVisualLarge: {
+  keyVisual: {
     background: `url(${fvLarge.src})`,
     backgroundRepeat: 'no-repeat',
     backgroundPosition: 'center',
@@ -23,13 +22,6 @@ const sxStyles = {
     height: '352px',
     marginInline: 'auto',
     '@media screen and (max-width:450px)': {
-      display: 'none',
-    },
-  },
-  keyVisualSmall: {
-    display: 'none',
-    '@media screen and (max-width:450px)': {
-      display: 'block',
       background: `url(${fvSmall.src})`,
       backgroundRepeat: 'no-repeat',
       backgroundPosition: 'center',
@@ -121,16 +113,19 @@ const sxStyles = {
       transform: 'none',
     },
   },
+  smallScreenBreak: {
+    display: 'none',
+    '@media screen and (max-width:450px)': {
+      display: 'inline',
+    },
+  },
 };
 
 const KeyVisual = () => {
-  const isSmallScreen = useMediaQuery('(max-width:450px)');
   return (
     <>
       <Box sx={sxStyles.wrap}>
-        <Box
-          sx={isSmallScreen ? sxStyles.keyVisualSmall : sxStyles.keyVisualLarge}
-        >
+        <Box sx={sxStyles.keyVisual}>
           <Box component="h1" sx={sxStyles.headingWrap}>
             <img
               src="../../../image/school/fv_balloon.png"
@@ -183,14 +178,15 @@ const KeyVisual = () => {
             >
               少人数での教室
             </Typography>
-            で{isSmallScreen && <br />}
+            で<Box component="br" sx={sxStyles.smallScreenBreak} />
             プログラミングを学びませんか？
           </Typography>
           <Typography
             variant="body2"
             style={{ lineHeight: '1.8', marginTop: '6px' }}
           >
-            とにかく楽しく学ぶをモットーに{isSmallScreen && <br />}
+            とにかく楽しく学ぶをモットーに
+            <Box component="br" sx={sxStyles.smallScreenBreak} />
             全力でお子様のサポートをいたします！
           </Typography>
         </Box>
