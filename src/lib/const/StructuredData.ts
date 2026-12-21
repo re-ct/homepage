@@ -76,33 +76,31 @@ export const fcData = {
     '@type': 'Country',
     name: '日本',
   },
-  offers: [
-    {
-      '@type': 'Offer',
-      name: '初期費用',
-      price: 300000,
+  offers: {
+    '@type': 'Offer',
+    name: 'Re:ProS フランチャイズ加盟',
+    priceSpecification: {
+      '@type': 'CompoundPriceSpecification',
       priceCurrency: 'JPY',
-      priceSpecification: {
-        '@type': 'PriceSpecification',
-        price: 300000,
-        priceCurrency: 'JPY',
-        valueAddedTaxIncluded: false,
-      },
+      priceComponent: [
+        {
+          '@type': 'PriceSpecification',
+          name: '初期費用',
+          price: 300000,
+          priceCurrency: 'JPY',
+          valueAddedTaxIncluded: false,
+        },
+        {
+          '@type': 'UnitPriceSpecification',
+          name: 'ロイヤリティ（月額固定）',
+          price: 10000,
+          priceCurrency: 'JPY',
+          unitCode: 'MON',
+          valueAddedTaxIncluded: false,
+        },
+      ],
     },
-    {
-      '@type': 'Offer',
-      name: 'ロイヤリティ（月額固定）',
-      price: 10000,
-      priceCurrency: 'JPY',
-      priceSpecification: {
-        '@type': 'UnitPriceSpecification',
-        price: 10000,
-        priceCurrency: 'JPY',
-        unitCode: 'MON',
-        valueAddedTaxIncluded: false,
-      },
-    },
-  ],
+  },
 };
 
 export const createFaqData = (
