@@ -16,8 +16,7 @@ import { adHourlyRate } from '@/lib/const/Prices';
 export const metadata = {
   openGraph: createOpenGraph('/demand/ad/'),
   title: 'インタラクティブ広告の制作承ります | 株式会社レクト',
-  description:
-    `スワイプやタップに反応するインタラクティブ広告を制作し、HTMLファイルで納品します。企画・デザインからの依頼も、実装のみの依頼も可能。料金は1時間${adHourlyRate.toLocaleString()}円（税抜）から要相談です。`,
+  description: `スワイプやタップに反応するインタラクティブ広告を制作し、HTMLファイルで納品します。企画・デザインからの依頼も、実装のみの依頼も可能。料金は1時間${adHourlyRate.toLocaleString()}円（税抜）から要相談です。`,
   robots: 'index,follow',
   alternates: {
     canonical: 'https://re-ct.co.jp/demand/ad/',

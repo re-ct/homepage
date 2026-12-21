@@ -18,8 +18,7 @@ const faqGroups = [
       {
         id: 'panel9',
         question: '加盟にはどのくらいの費用がかかりますか？',
-        answer:
-          `初期費用が${formatFcFeeInManYen(fcPlan.initialFee)}（税抜）、ロイヤリティが月額${formatFcFeeInManYen(fcPlan.monthlyRoyalty)}（税抜）です。ロイヤリティは生徒数が増えても変わりません。\nこのほか、開校場所、PCやタブレット、インターネット環境、集客にかかる費用はオーナー様のご負担となります。`,
+        answer: `初期費用が${formatFcFeeInManYen(fcPlan.initialFee)}（税抜）、ロイヤリティが月額${formatFcFeeInManYen(fcPlan.monthlyRoyalty)}（税抜）です。ロイヤリティは生徒数が増えても変わりません。\nこのほか、開校場所、PCやタブレット、インターネット環境、集客にかかる費用はオーナー様のご負担となります。`,
       },
       {
         id: 'panel11',
@@ -41,8 +40,7 @@ const faqGroups = [
       {
         id: 'panel8',
         question: '教室を閉鎖（廃業）する場合、違約金などは発生しますか？',
-        answer:
-          `いいえ、万が一運営が困難になった場合も、違約金なしで閉鎖が可能です。\nただし、最低契約期間として${fcPlan.minimumContractMonths}ヶ月間の運営を定めております。`,
+        answer: `いいえ、万が一運営が困難になった場合も、違約金なしで閉鎖が可能です。\nただし、最低契約期間として${fcPlan.minimumContractMonths}ヶ月間の運営を定めております。`,
       },
     ],
   },

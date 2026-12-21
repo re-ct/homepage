@@ -299,7 +299,9 @@ const Fee = () => {
               <Box component="tr">
                 <Box component="th">契約期間</Box>
                 <Box component="td">
-                  最低 <Box component="strong">{fcPlan.minimumContractMonths}</Box>ヶ月
+                  最低{' '}
+                  <Box component="strong">{fcPlan.minimumContractMonths}</Box>
+                  ヶ月
                   <Box
                     component="span"
                     sx={commonSxStyles.typography.normalText}

@@ -54,8 +54,7 @@ export const fcData = {
   '@id': `${siteUrl}/school/fc/#service`,
   name: 'プログラミング教室 Re:ProS フランチャイズ',
   serviceType: 'こども向けプログラミング教室のフランチャイズ',
-  description:
-    `小学生〜高校生向けプログラミング教室Re:ProS（レプロス）のフランチャイズ。初期費用${formatFcFeeInManYen(fcPlan.initialFee)}（税抜）、ロイヤリティは生徒数に関わらず月額固定${formatFcFeeInManYen(fcPlan.monthlyRoyalty)}（税抜）、契約期間は最低${fcPlan.minimumContractMonths}ヶ月（以降自動更新）。RobloxとScratchの教材を本部が提供し、プログラミング未経験でも開講できます。`,
+  description: `小学生〜高校生向けプログラミング教室Re:ProS（レプロス）のフランチャイズ。初期費用${formatFcFeeInManYen(fcPlan.initialFee)}（税抜）、ロイヤリティは生徒数に関わらず月額固定${formatFcFeeInManYen(fcPlan.monthlyRoyalty)}（税抜）、契約期間は最低${fcPlan.minimumContractMonths}ヶ月（以降自動更新）。RobloxとScratchの教材を本部が提供し、プログラミング未経験でも開講できます。`,
   url: `${siteUrl}/school/fc/`,
   image: `${siteUrl}/image/ogp_repros.png`,
   brand: {
