@@ -5,6 +5,8 @@ import Accordion from '@mui/material/Accordion';
 import AccordionSummary from '@mui/material/AccordionSummary';
 import AccordionDetails from '@mui/material/AccordionDetails';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
+import JsonLd from '@/components/JsonLd';
+import { createFaqData } from '@/lib/const/StructuredData';
 
 const sxStyles = {
   accordion: {
@@ -91,6 +93,7 @@ const accordionData = [
 const Faq = () => {
   return (
     <Box sx={{ pt: 6, pb: 10, mx: 3 }}>
+      <JsonLd data={createFaqData(accordionData)} />
       <Typography variant="h2" sx={sxStyles.heading}>
         <img
           src={headingTeacherImg.src}

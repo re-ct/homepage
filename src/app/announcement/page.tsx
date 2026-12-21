@@ -10,6 +10,10 @@ export const metadata = {
   openGraph: createOpenGraph('/announcement/'),
   title: '電子公告 | 株式会社レクト',
   description: '株式会社レクトの電子公告をご覧いただけます。',
+  robots: 'index,follow',
+  alternates: {
+    canonical: 'https://re-ct.co.jp/announcement/',
+  },
 };
 
 const sxStyles = {

@@ -205,7 +205,7 @@ const sxStyles = {
     display: 'grid',
     gridTemplateColumns: 'repeat(2, 1fr)',
     gap: '24px',
-    '@media screen and (max-width:450px)': {
+    '@media screen and (max-width:768px)': {
       gridTemplateColumns: '1fr',
       gap: '16px',
     },

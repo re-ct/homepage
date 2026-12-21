@@ -3,6 +3,7 @@ import { commonSxStyles } from '../components/Style';
 import React from 'react';
 import FadeInOnView from '../../../components/FadeInOnView';
 import { CommonLink } from '../../../components/CommonLink';
+import { fcPlan } from '@/lib/const/Prices';
 
 import {
   CheckCircleOutlined,
@@ -58,7 +59,7 @@ const point: Point[] = [
     id: 2,
     title: (
       <>
-        月額1万円<span>(税抜) </span>の<br />
+        月額{fcPlan.monthlyRoyalty / 10000}万円<span>(税抜) </span>の<br />
         固定ロイヤリティで始めやすい<span>※</span>
       </>
     ),

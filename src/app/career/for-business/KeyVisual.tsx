@@ -103,7 +103,7 @@ const KeyVisual = () => {
   return (
     <Box sx={sxStyles.wrap}>
       <Box sx={sxStyles.contents}>
-        <Typography sx={sxStyles.mainCopy}>
+        <Typography component="h1" sx={sxStyles.mainCopy}>
           ITエンジニア採用<span>を</span>
           {isSmallScreen && <br />}より確実に。
         </Typography>

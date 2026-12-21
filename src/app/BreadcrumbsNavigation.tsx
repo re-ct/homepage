@@ -4,6 +4,8 @@ import Breadcrumbs from '@mui/material/Breadcrumbs';
 import Link from '@mui/material/Link';
 import { Box, Typography } from '@mui/material';
 import { usePathname } from 'next/navigation';
+import JsonLd from '@/components/JsonLd';
+import { createBreadcrumbData } from '@/lib/const/StructuredData';
 
 type TBreadCrumbProps = {
   titles?: string[];
@@ -35,9 +37,19 @@ const BreadcrumbNavigation: React.FC<TBreadCrumbProps> = ({
 }: TBreadCrumbProps) => {
   const paths = usePathname();
   const pathNames = paths.split('/').filter((path) => path);
+  const breadcrumbItems = [
+    { name: '株式会社レクト', path: '/' },
+    ...pathNames.map((link, index) => ({
+      name: titles?.[index] ?? link,
+      path: `/${pathNames.slice(0, index + 1).join('/')}/`,
+    })),
+  ];
 
   return (
     <Box component="section" sx={sxStyles.wrap}>
+      {pathNames.length > 0 && (
+        <JsonLd data={createBreadcrumbData(breadcrumbItems)} />
+      )}
       <Breadcrumbs aria-label="breadcrumb" separator="›" sx={{ my: 2, mx: 2 }}>
         <Link
           key="link-home"

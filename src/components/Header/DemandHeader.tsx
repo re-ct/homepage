@@ -17,6 +17,11 @@ const sxStyles = {
     alignItems: 'center',
     py: 2,
     mx: 'auto',
+    fontSize: '2em',
+    fontWeight: 'bold',
+    '&>a': {
+      display: 'flex',
+    },
   },
   demandButton: {
     fontSize: 14,
@@ -60,7 +65,7 @@ const DemandHeader = () => {
         boxShadow: '0px 1px 2px rgba(0,0,0, 0.08)',
       }}
     >
-      <Box sx={sxStyles.demandHeader} component="h1">
+      <Box sx={sxStyles.demandHeader}>
         <CommonLink
           link={{
             href: '/',

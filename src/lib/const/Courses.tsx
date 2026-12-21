@@ -23,6 +23,11 @@ type Course = {
   };
 };
 
+export const schoolFees = {
+  materials: 500, // 教材費(月)
+  admission: 10000, // 入会費
+} as const;
+
 export const Courses: Course[] = [
   {
     id: 1,
@@ -41,8 +46,7 @@ export const Courses: Course[] = [
     duration: '1回60分',
     price: {
       tuition: 6500,
-      materials: 500,
-      admission: 10000,
+      ...schoolFees,
     },
     schedule: {
       dayOfWeeks: ['月', '火', '水', '木', '金'],
@@ -67,8 +71,7 @@ export const Courses: Course[] = [
     duration: '1回60分',
     price: {
       tuition: 8500,
-      materials: 500,
-      admission: 10000,
+      ...schoolFees,
     },
     schedule: {
       dayOfWeeks: ['月', '火', '水', '木', '金'],
@@ -92,8 +95,7 @@ export const Courses: Course[] = [
     duration: '1回60分',
     price: {
       tuition: 8500,
-      materials: 500,
-      admission: 10000,
+      ...schoolFees,
     },
     schedule: {
       dayOfWeeks: ['月', '火', '水', '木', '金'],

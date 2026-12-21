@@ -6,11 +6,14 @@ import Business from '../modules/Business';
 import Contact from '@/modules/Contact';
 import BreadcrumbsNavigation from './BreadcrumbsNavigation';
 import { schoolTopTitle } from '@/lib/const/BreadCrumbTitle';
+import JsonLd from '@/components/JsonLd';
+import { organizationData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/'),
-  title: '株式会社レクト',
-  description: '開発業務の請負やプログラミング教室の運営を行っております。',
+  title: '株式会社レクト｜プログラミング教室運営・Web開発',
+  description:
+    '愛知県豊川市の株式会社レクト。プログラミング教室Re:ProSの運営、Web開発業務の請負や生成AIの導入支援を行っています。',
   robots: 'index,follow',
   alternates: {
     canonical: 'https://re-ct.co.jp',
@@ -20,6 +23,7 @@ export const metadata = {
 export default function Home() {
   return (
     <main>
+      <JsonLd data={organizationData} />
       <Kv />
       <Business />
       <Company />

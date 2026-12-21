@@ -10,6 +10,8 @@ import Flow from './Flow';
 import Faq from './Faq';
 import Contact from './Contact';
 import { demandAiTitle } from '@/lib/const/BreadCrumbTitle';
+import JsonLd from '@/components/JsonLd';
+import { createServiceData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/demand/ai/'),
@@ -25,6 +27,15 @@ export const metadata = {
 const DemandAi = () => {
   return (
     <main style={{ color: '#000' }}>
+      <JsonLd
+        data={createServiceData({
+          name: 'AI導入・活用支援',
+          serviceType: 'AI導入支援',
+          description: metadata.description,
+          path: '/demand/ai/',
+          audienceType: 'AIの導入・活用を検討している企業',
+        })}
+      />
       <KeyVisual />
       <Worry />
       <Service />

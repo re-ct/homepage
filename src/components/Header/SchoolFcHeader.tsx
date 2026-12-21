@@ -83,6 +83,8 @@ const sxStyles = {
     justifyContent: 'space-between',
     alignItems: 'center',
     py: '20px',
+    fontSize: '2em',
+    fontWeight: 'bold',
     '& > a': {
       textDecoration: 'none',
       display: 'flex',
@@ -274,10 +276,10 @@ const SchoolFcHeader = () => {
       }}
     >
       <Box sx={sxStyles.wrap}>
-        <Box sx={sxStyles.schoolHeader} component="h1">
+        <Box sx={sxStyles.schoolHeader}>
           <CommonLink
             link={{
-              href: '/school/fc',
+              href: '/school/fc/',
               external: false,
             }}
           >

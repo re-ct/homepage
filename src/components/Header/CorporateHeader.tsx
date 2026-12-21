@@ -13,6 +13,12 @@ const sxStyles = {
     alignItems: 'center',
     py: '10px',
     mx: 'auto',
+    fontSize: '2em',
+    fontWeight: 'bold',
+    '& > a': {
+      display: 'flex',
+      height: '40px',
+    },
   },
   button: {
     fontSize: 14,
@@ -49,7 +55,7 @@ const CorporateHeader = () => {
         boxShadow: '0px 1px 2px rgba(0,0,0, 0.08)',
       }}
     >
-      <Box sx={sxStyles.header} component="h1">
+      <Box sx={sxStyles.header}>
         <CommonLink
           link={{
             href: '/',

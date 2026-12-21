@@ -1,9 +1,12 @@
-import { Box, Typography } from '@mui/material';
+'use client';
+import { useState } from 'react';
+import { Box, ClickAwayListener, Typography } from '@mui/material';
 import Heading2 from '../components/Heading2';
 import { commonSxStyles } from '../components/Style';
 import Tooltip from '@mui/material/Tooltip';
 import Button from '@mui/material/Button';
 import HelpOutlineOutlinedIcon from '@mui/icons-material/HelpOutlineOutlined';
+import { adHourlyRate } from '@/lib/const/Prices';
 
 const sxStyles = {
   wrap: {
@@ -113,6 +116,8 @@ const sxStyles = {
 };
 
 const Plan = () => {
+  const [isTooltipOpen, setIsTooltipOpen] = useState(false);
+
   return (
     <Box
       sx={{
@@ -159,69 +164,78 @@ const Plan = () => {
                     component="strong"
                     sx={commonSxStyles.typography.heading3}
                   >
-                    5,000
+                    {adHourlyRate.toLocaleString()}
                   </Typography>
                   円 (税抜)
                 </Box>
-                <Tooltip
-                  title={
-                    <Box
-                      component="dl"
-                      sx={commonSxStyles.typography.smallText}
-                    >
-                      <Box sx={sxStyles.tipList}>
-                        <Box component="dt" sx={sxStyles.tipTitle}>
-                          デザインの実装のみ
+                <ClickAwayListener onClickAway={() => setIsTooltipOpen(false)}>
+                  <Tooltip
+                    open={isTooltipOpen}
+                    onOpen={() => setIsTooltipOpen(true)}
+                    onClose={() => setIsTooltipOpen(false)}
+                    disableTouchListener
+                    title={
+                      <Box
+                        component="dl"
+                        sx={commonSxStyles.typography.smallText}
+                      >
+                        <Box sx={sxStyles.tipList}>
+                          <Box component="dt" sx={sxStyles.tipTitle}>
+                            デザインの実装のみ
+                          </Box>
+                          <Box component="dd" sx={sxStyles.tipPrice}>
+                            8時間〜 (40,000円〜)
+                          </Box>
                         </Box>
-                        <Box component="dd" sx={sxStyles.tipPrice}>
-                          8時間〜 (40,000円〜)
+                        <Box sx={sxStyles.tipList}>
+                          <Box component="dt" sx={sxStyles.tipTitle}>
+                            デザイン作成から実装まで
+                          </Box>
+                          <Box component="dd" sx={sxStyles.tipPrice}>
+                            12時間〜 (60,000円〜)
+                          </Box>
+                        </Box>
+                        <Box sx={sxStyles.tipList}>
+                          <Box component="dt" sx={sxStyles.tipTitle}>
+                            訴求案の企画・構成からの伴走
+                          </Box>
+                          <Box component="dd" sx={sxStyles.tipPrice}>
+                            40時間〜 (200,000円〜)
+                          </Box>
                         </Box>
                       </Box>
-                      <Box sx={sxStyles.tipList}>
-                        <Box component="dt" sx={sxStyles.tipTitle}>
-                          デザイン作成から実装まで
-                        </Box>
-                        <Box component="dd" sx={sxStyles.tipPrice}>
-                          12時間〜 (60,000円〜)
-                        </Box>
-                      </Box>
-                      <Box sx={sxStyles.tipList}>
-                        <Box component="dt" sx={sxStyles.tipTitle}>
-                          訴求案の企画・構成からの伴走
-                        </Box>
-                        <Box component="dd" sx={sxStyles.tipPrice}>
-                          40時間〜 (200,000円〜)
-                        </Box>
-                      </Box>
-                    </Box>
-                  }
-                  arrow
-                  placement="bottom-end"
-                  slotProps={{
-                    tooltip: {
-                      sx: {
-                        minWidth: '400px',
-                        backgroundColor: commonSxStyles.color.white,
-                        boxShadow: '0px 1px 5px rgba(0,69,138,0.2)',
-                        padding: '20px 16px',
-                        border: '1px solid #fff',
-                        color: commonSxStyles.color.black,
-                        '& .MuiTooltip-arrow': {
-                          color: commonSxStyles.color.white,
-                        },
-                        '@media screen and (max-width:768px)': {
-                          minWidth: '100%',
-                          maxWidth: '100%',
+                    }
+                    arrow
+                    placement="bottom-end"
+                    slotProps={{
+                      tooltip: {
+                        sx: {
+                          minWidth: '400px',
+                          backgroundColor: commonSxStyles.color.white,
+                          boxShadow: '0px 1px 5px rgba(0,69,138,0.2)',
+                          padding: '20px 16px',
+                          border: '1px solid #fff',
+                          color: commonSxStyles.color.black,
+                          '& .MuiTooltip-arrow': {
+                            color: commonSxStyles.color.white,
+                          },
+                          '@media screen and (max-width:768px)': {
+                            minWidth: '100%',
+                            maxWidth: '100%',
+                          },
                         },
                       },
-                    },
-                  }}
-                >
-                  <Button sx={sxStyles.button}>
-                    <HelpOutlineOutlinedIcon />
-                    作業時間の目安
-                  </Button>
-                </Tooltip>
+                    }}
+                  >
+                    <Button
+                      sx={sxStyles.button}
+                      onClick={() => setIsTooltipOpen(true)}
+                    >
+                      <HelpOutlineOutlinedIcon />
+                      作業時間の目安
+                    </Button>
+                  </Tooltip>
+                </ClickAwayListener>
               </Box>
             </Box>
           </Box>

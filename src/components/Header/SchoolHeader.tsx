@@ -16,9 +16,12 @@ const sxStyles = {
     alignItems: 'center',
     py: 2,
     mx: 'auto',
+    fontSize: '2em',
+    fontWeight: 'bold',
     '& a': {
       maxWidth: '150px',
       width: '40%',
+      display: 'flex',
       '&>img': {
         width: '100%',
         height: 'auto',
@@ -51,13 +54,13 @@ const SchoolHeader = () => {
   const router = useRouter();
   const schoolHandleClick = (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault();
-    router.push('/school/complete');
+    router.push('/school/complete/');
   };
 
   return (
     <Toolbar sx={{ backgroundColor: '#fff' }}>
-      <Box sx={sxStyles.schoolHeader} component="h1">
-        <Link href="/school">
+      <Box sx={sxStyles.schoolHeader}>
+        <Link href="/school/">
           <Image
             alt="豊川市でプログラミングを学ぶならRe:ProS(レプロス)"
             src={logoReprosImg}

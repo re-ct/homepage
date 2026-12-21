@@ -5,7 +5,7 @@ import Link from 'next/link';
 import List from '@mui/material/List';
 import ListItem from '@mui/material/ListItem';
 import { PlayCircle } from '@mui/icons-material';
-import { Courses } from '../../lib/const/Courses';
+import { Courses, schoolFees } from '../../lib/const/Courses';
 
 const sxStyles = {
   wrap: {
@@ -199,7 +199,9 @@ const Curriculum = () => {
           ))}
         </List>
         <Typography sx={sxStyles.note}>
-          ※ 別途、入会費10,000円（初回のみ）、教材費500円（月額）かかります。
+          ※ 別途、入会費{schoolFees.admission.toLocaleString()}
+          円（初回のみ）、教材費{schoolFees.materials.toLocaleString()}
+          円（月額）かかります。
         </Typography>
       </Box>
     </Box>

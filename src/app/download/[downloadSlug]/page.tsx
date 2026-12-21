@@ -30,6 +30,11 @@ export async function generateMetadata({ params }: DownloadDetailsPageProps) {
       `/download/${encodeURIComponent(downloadSlug)}/`,
     ),
     title: `${item.name} | 株式会社レクト`,
+    description: `株式会社レクトの資料「${item.name}」のお申し込みページです。フォームからお問い合わせいただくと、資料を閲覧いただけます。`,
+    robots: 'index,follow',
+    alternates: {
+      canonical: `https://re-ct.co.jp/download/${item.slug}/`,
+    },
   };
 }
 
@@ -233,7 +238,7 @@ const DownloadDetailsPage = async ({ params }: DownloadDetailsPageProps) => {
                 <Box component="li" key={item.slug}>
                   <CommonLink
                     link={{
-                      href: `/download/${item.slug}`,
+                      href: `/download/${item.slug}/`,
                       external: false,
                     }}
                   >
