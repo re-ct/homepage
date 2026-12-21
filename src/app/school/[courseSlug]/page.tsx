@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: CoursePageProps) {
       'repros',
     ),
     title: `${course.name.category} ${course.name.level}コース | プログラミングを学ぶならRe:ProS(レプロス)`,
-    description: `豊川市のプログラミング教室Re:ProSの${course.name.category} ${course.name.level}コース。対象は${course.target}、${course.sessionCount}・${course.duration}、受講料は月${course.price.tuition.toLocaleString()}円（税込、教材費・入会金別）。`,
+    description: `プログラミング教室Re:ProSの${course.name.category} ${course.name.level}コース。対象は${course.target}、${course.sessionCount}・${course.duration}、受講料は月${course.price.tuition.toLocaleString()}円（税込、教材費・入会金別）。`,
     robots: 'index,follow',
     alternates: {
       canonical: `https://re-ct.co.jp/school/${course.slug}/`,

@@ -11,7 +11,7 @@ import { organizationData } from '@/lib/const/StructuredData';
 
 export const metadata = {
   openGraph: createOpenGraph('/'),
-  title: '株式会社レクト｜プログラミング教室・Web開発',
+  title: '株式会社レクト（RE:CT）｜プログラミング教室・Web開発',
   description:
     '愛知県豊川市の株式会社レクト。プログラミング教室Re:ProSの運営、Web開発業務の請負や生成AIの導入支援を行っています。',
   robots: 'index,follow',
