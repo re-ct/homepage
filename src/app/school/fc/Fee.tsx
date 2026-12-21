@@ -3,6 +3,7 @@ import { commonSxStyles } from '../components/Style';
 import equal from '../../../../public/image/school/fc/fee_equal.svg';
 import minus from '../../../../public/image/school/fc/fee_minus.svg';
 import FadeInOnView from '../../../components/FadeInOnView';
+import { fcPlan } from '@/lib/const/Prices';
 
 const sxStyles = {
   table: {
@@ -262,7 +263,8 @@ const Fee = () => {
               <Box component="tr">
                 <Box component="th">初期費用</Box>
                 <Box component="td">
-                  <Box component="strong">30</Box>万円
+                  <Box component="strong">{fcPlan.initialFee / 10000}</Box>
+                  万円
                   <Box
                     component="span"
                     sx={commonSxStyles.typography.normalText}
@@ -282,7 +284,9 @@ const Fee = () => {
                     生徒数に関わらず
                   </Box>
                   <br />
-                  月額固定 <Box component="strong">1</Box>万円
+                  月額固定{' '}
+                  <Box component="strong">{fcPlan.monthlyRoyalty / 10000}</Box>
+                  万円
                   <Box
                     component="span"
                     sx={commonSxStyles.typography.normalText}
@@ -295,7 +299,7 @@ const Fee = () => {
               <Box component="tr">
                 <Box component="th">契約期間</Box>
                 <Box component="td">
-                  最低 <Box component="strong">6</Box>ヶ月
+                  最低 <Box component="strong">{fcPlan.minimumContractMonths}</Box>ヶ月
                   <Box
                     component="span"
                     sx={commonSxStyles.typography.normalText}
@@ -397,7 +401,9 @@ const Fee = () => {
                 </Box>
                 <Box component="dd" sx={sxStyles.ddFeeDetails}>
                   <Box component="ul">
-                    <Typography component="li">ロイヤリティ：1万円</Typography>
+                    <Typography component="li">
+                      ロイヤリティ：{fcPlan.monthlyRoyalty / 10000}万円
+                    </Typography>
                     <Typography component="li">
                       人件費：8万円
                       <Typography component="span">

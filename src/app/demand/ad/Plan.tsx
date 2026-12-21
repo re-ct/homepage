@@ -6,6 +6,7 @@ import { commonSxStyles } from '../components/Style';
 import Tooltip from '@mui/material/Tooltip';
 import Button from '@mui/material/Button';
 import HelpOutlineOutlinedIcon from '@mui/icons-material/HelpOutlineOutlined';
+import { adHourlyRate } from '@/lib/const/Prices';
 
 const sxStyles = {
   wrap: {
@@ -163,7 +164,7 @@ const Plan = () => {
                     component="strong"
                     sx={commonSxStyles.typography.heading3}
                   >
-                    5,000
+                    {adHourlyRate.toLocaleString()}
                   </Typography>
                   円 (税抜)
                 </Box>
